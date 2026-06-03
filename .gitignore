@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files
+*.xlsx
+*.xls
+*.csv
+*.xlsx.bak
+
+# Environment
+.env
+.env.local
+secrets/
+credentials/
+
+# Temporary
+temp/
+*.tmp
+*.bak
