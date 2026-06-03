@@ -51,9 +51,6 @@ The project works with LinkedIn Learning data including:
 - Course categories and skills
 - Employee participation data
 
-## Usage
-
-[Add specific usage instructions based on your project implementation]
 
 ## Key Insights
 
@@ -68,9 +65,6 @@ This project helps answer critical questions:
 
 Contributions are welcome! Please feel free to submit issues and pull requests to improve the project.
 
-## License
-
-[Add appropriate license information]
 
 ## Contact
 
